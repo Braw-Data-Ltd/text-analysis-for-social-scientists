@@ -37,7 +37,6 @@ Open the practical notebooks in Google Colab from the [code README](code/README.
 ### Presentations
 
 * [Presentation 1: Text as Data and Similarities Across Documents](./presentations/presentation-1-text-as-data-2026-12-10.pdf)
-* [Presentation 2: LLMs — Structured, Verifiable Output from Text](./presentations/presentation-2-llms-structured-verifiable-output-2026-12-10.pdf)
 
 ### Other materials
 
