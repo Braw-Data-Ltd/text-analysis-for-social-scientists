@@ -25,8 +25,7 @@ This repository houses the materials for this half-day session, adapted from a o
 | 14:25–14:35 | Break |
 | 14:35–14:50 | Presentation 1 (part B): similarities across documents |
 | 14:50–15:35 | Practical 2: discovering similarities across documents |
-| 15:35–15:45 | Presentation 2: LLMs — structured, verifiable output from text |
-| 15:45–16:00 | From the classroom to production: Braw Data's charity accounts corpus (live demonstration), and Q&A |
+| 15:35–16:00 | From the classroom to production: Braw Data's charity accounts corpus (live demonstration), and Q&A |
 
 ### Interactive coding materials
 
